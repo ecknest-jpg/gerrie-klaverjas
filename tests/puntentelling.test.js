@@ -1,12 +1,12 @@
-// Bedient de TEST-app zoals een speler dat doet en controleert de puntentelling.
-// Andere versie testen: APP=index.html npm test
+// Bedient de app zoals een speler dat doet en controleert de puntentelling.
+// Andere versie testen: APP=versies/2.20/index.html npm test
 const {test,before,after,beforeEach}=require('node:test');
 const assert=require('node:assert/strict');
 const path=require('node:path');
 const {pathToFileURL}=require('node:url');
 const {chromium}=require('playwright');
 
-const url=pathToFileURL(path.join(__dirname,'..',process.env.APP||'test/index.html')).href;
+const url=pathToFileURL(path.join(__dirname,'..',process.env.APP||'index.html')).href;
 let browser,page,errors,dialogs,acceptDialogs;
 
 before(async()=>{browser=await chromium.launch()});
