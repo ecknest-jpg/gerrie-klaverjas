@@ -1,0 +1,6 @@
+{
+  "name": "klaverjas-tests",
+  "private": true,
+  "scripts": {"test": "node --test puntentelling.test.js"},
+  "devDependencies": {"playwright": "1.63.0"}
+}
